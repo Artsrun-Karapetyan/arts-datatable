@@ -1,0 +1,76 @@
+{
+  "name": "arts-datatable",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Reusable React data table with server-side query mode, backend-driven filters, exports, URL sync, fixed columns, and card view.",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "main": "./dist/arts-datatable.cjs",
+  "module": "./dist/arts-datatable.js",
+  "types": "./dist/main.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/main.d.ts",
+      "import": "./dist/arts-datatable.js",
+      "require": "./dist/arts-datatable.cjs"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "react",
+    "datatable",
+    "table",
+    "mui",
+    "tanstack-table",
+    "filters",
+    "pagination",
+    "virtualization"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artsrunkarapetyan/arts-datatable.git"
+  },
+  "homepage": "https://github.com/artsrunkarapetyan/arts-datatable#readme",
+  "bugs": {
+    "url": "https://github.com/artsrunkarapetyan/arts-datatable/issues"
+  },
+  "scripts": {
+    "build": "vite build && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@mui/icons-material": "^9.0.1",
+    "@mui/material": "^9.0.1",
+    "@mui/x-date-pickers": "^9.1.0",
+    "@tanstack/react-table": "^8.21.3",
+    "dayjs": "^1.11.19",
+    "react": "^18.3.1 || ^19.0.0",
+    "react-dom": "^18.3.1 || ^19.0.0"
+  },
+  "dependencies": {
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1"
+  },
+  "devDependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@mui/icons-material": "^9.0.1",
+    "@mui/material": "^9.0.1",
+    "@mui/x-date-pickers": "^9.1.0",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "@tanstack/react-table": "^8.21.3",
+    "dayjs": "^1.11.19",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.4"
+  }
+}

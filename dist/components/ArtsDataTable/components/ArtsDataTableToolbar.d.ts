@@ -1,0 +1,25 @@
+import type { Table } from '@tanstack/react-table';
+import type { ArtsTableQuery, ArtsToolbarAction } from '../../../types/ArtsDataTableTypes';
+type ArtsDataTableToolbarProps<TData, TAccess> = {
+    table: Table<TData>;
+    title?: string;
+    access?: TAccess;
+    query: ArtsTableQuery;
+    viewMode: 'table' | 'grid';
+    onViewModeChange: (viewMode: 'table' | 'grid') => void;
+    onQueryChange: (query: ArtsTableQuery) => void;
+    onMoveColumn: (columnId: string, direction: 'left' | 'right') => void;
+    actions: ArtsToolbarAction<TAccess>[];
+    enableCsvExport: boolean;
+    csvFileName: string;
+    enablePdfExport: boolean;
+    pdfFileName: string;
+    enableColumnVisibility: boolean;
+    enableColumnResize: boolean;
+    enableColumnReorder: boolean;
+    enableDensity: boolean;
+    enableGlobalSearch: boolean;
+    searchPlaceholder: string;
+};
+export declare const ArtsDataTableToolbar: <TData, TAccess>({ table, title, access, query, viewMode, onViewModeChange, onQueryChange, onMoveColumn, actions, enableCsvExport, csvFileName, enablePdfExport, pdfFileName, enableColumnVisibility, enableColumnResize, enableColumnReorder, enableDensity, enableGlobalSearch, searchPlaceholder }: ArtsDataTableToolbarProps<TData, TAccess>) => import("react/jsx-runtime").JSX.Element;
+export {};
